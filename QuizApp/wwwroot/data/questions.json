@@ -3547,5 +3547,369 @@
   ],
   "answer": 0,
   "explanation": "Elgafaji: rileva la violenza di livello tale che il civile rischia il grave danno per il solo fatto di trovarsi sul territorio; la Convenzione di Ginevra non tutela dal timore di essere coinvolti in un conflitto."
+ },
+ {
+  "id": "t15-001",
+  "topic": "Diritto internazionale del mare",
+  "question": "Quale principio ha caratterizzato per secoli il diritto internazionale del mare classico?",
+  "options": [
+   "La libertà dei mari, con il solo limite del rispetto della pari libertà altrui",
+   "La sovranità piena dello Stato costiero su tutte le acque entro 200 miglia",
+   "La gestione comune delle acque affidata a un'autorità internazionale",
+   "Il dominio esclusivo della potenza navale più forte su ciascun oceano"
+  ],
+  "answer": 0,
+  "explanation": "Nel diritto classico nessuno Stato poteva impedire l'uso degli spazi marini agli altri; l'unico limite era il rispetto della pari libertà altrui."
+ },
+ {
+  "id": "t15-002",
+  "topic": "Diritto internazionale del mare",
+  "question": "Quale convenzione ha superato le quattro Convenzioni di Ginevra del 1958 sul diritto del mare?",
+  "options": [
+   "La Convenzione delle Nazioni Unite sul diritto del mare di Stoccolma del 1972",
+   "La Convenzione delle Nazioni Unite sul diritto del mare di Montego Bay del 1982",
+   "La Convenzione di Ginevra sul diritto del mare e dei fondali del 1994",
+   "La Convenzione di Rio de Janeiro sul diritto del mare del 1992"
+  ],
+  "answer": 1,
+  "explanation": "La UNCLOS (Convenzione di Montego Bay, 1982, in vigore dal 1994) afferma di sostituire le quattro Convenzioni di Ginevra del 1958."
+ },
+ {
+  "id": "t15-003",
+  "topic": "Diritto internazionale del mare",
+  "question": "Quale fattore ha reso necessaria una nuova convenzione sul diritto del mare dopo quelle del 1958?",
+  "options": [
+   "La fine della Guerra fredda, che ha imposto di ridisegnare i confini marittimi tra i due blocchi contrapposti",
+   "L'istituzione dell'ITLOS, che chiedeva una nuova convenzione da applicare nelle proprie sentenze",
+   "La scoperta che i fondali oltre le 200 miglia non contengono risorse minerarie sfruttabili",
+   "La decolonizzazione, che ha moltiplicato gli Stati costieri, insieme allo sviluppo delle tecnologie di sfruttamento dei fondali"
+  ],
+  "answer": 3,
+  "explanation": "Dagli anni Sessanta la decolonizzazione aumenta il numero degli Stati costieri e solo alcuni Stati acquisiscono la tecnologia per sfruttare intensivamente i fondali."
+ },
+ {
+  "id": "t15-004",
+  "topic": "Diritto internazionale del mare",
+  "question": "Fino a quale distanza dalla costa si estende il mare territoriale e quale regime vi si applica?",
+  "options": [
+   "Fino a 24 miglia; lo Stato vi esercita solo controlli doganali, sanitari e sull'immigrazione",
+   "Fino a 12 miglia; lo Stato vi ha solo diritti esclusivi di sfruttamento delle risorse ittiche",
+   "Fino a 12 miglia; è equiparato al territorio dello Stato, che vi esercita sovranità esclusiva",
+   "Fino a 200 miglia; è equiparato al territorio dello Stato, ma solo se viene istituito"
+  ],
+  "answer": 2,
+  "explanation": "Il mare territoriale si estende fino a 12 miglia ed è sottoposto alla sovranità esclusiva dello Stato costiero, con i soli limiti del passaggio inoffensivo e della giurisdizione penale."
+ },
+ {
+  "id": "t15-005",
+  "topic": "Diritto internazionale del mare",
+  "question": "Come può essere misurato il mare territoriale lungo una costa molto frastagliata, secondo la UNCLOS?",
+  "options": [
+   "Con il sistema dell'isobata, cioè una linea che congiunge i punti di eguale profondità del fondale",
+   "Con il sistema delle linee rette, cioè una linea di base che congiunge i punti sporgenti della costa",
+   "Con il sistema dell'alta marea, cioè la linea raggiunta dal mare nel suo livello massimo",
+   "Con il sistema delle coordinate depositate presso il Segretario generale dell'ONU"
+  ],
+  "answer": 1,
+  "explanation": "La UNCLOS prevede due sistemi alternativi: la linea di bassa marea, che segue la costa, e le linee rette che congiungono i punti sporgenti."
+ },
+ {
+  "id": "t15-006",
+  "topic": "Diritto internazionale del mare",
+  "question": "Un sottomarino straniero attraversa il mare territoriale di uno Stato. A quale condizione il suo passaggio è consentito?",
+  "options": [
+   "Se lo Stato costiero ha espressamente autorizzato il transito con un accordo bilaterale",
+   "Se il passaggio è continuo, rapido e senza attracco e il sottomarino naviga in superficie",
+   "Se il sottomarino resta in immersione per non disturbare la navigazione commerciale",
+   "In nessun caso, perché il passaggio inoffensivo non spetta alle navi da guerra"
+  ],
+  "answer": 1,
+  "explanation": "Il passaggio inoffensivo spetta anche alle navi da guerra; i sottomarini hanno però l'obbligo di navigare in superficie."
+ },
+ {
+  "id": "t15-007",
+  "topic": "Diritto internazionale del mare",
+  "question": "Secondo l'art. 19 UNCLOS, quando il passaggio di una nave straniera nel mare territoriale è «inoffensivo»?",
+  "options": [
+   "Quando la nave non trasporta merci soggette a dazi doganali nello Stato costiero",
+   "Quando la nave batte bandiera di uno Stato parte della Convenzione di Montego Bay",
+   "Quando la nave ha comunicato in anticipo la rotta al Segretario generale dell'ONU",
+   "Quando non arreca pregiudizio alla pace, al buon ordine e alla sicurezza dello Stato costiero"
+  ],
+  "answer": 3,
+  "explanation": "Art. 19 UNCLOS; in caso di passaggio non inoffensivo (es. esercitazioni militari, lancio di droni verso la costa) lo Stato costiero può adottare misure idonee per impedirlo."
+ },
+ {
+  "id": "t15-008",
+  "topic": "Diritto internazionale del mare",
+  "question": "Su una nave straniera in transito nel mare territoriale un marinaio ruba il portafogli a un collega. Lo Stato costiero può esercitare la giurisdizione penale?",
+  "options": [
+   "Sì, perché il mare territoriale è sottoposto alla sua piena ed esclusiva sovranità",
+   "No, perché il fatto non ha alcuna ripercussione sulla vita della comunità territoriale",
+   "Sì, ma solo se il furto è stato commesso da un cittadino dello Stato costiero",
+   "No, perché la giurisdizione penale sui fatti in mare spetta solo all'ITLOS"
+  ],
+  "answer": 1,
+  "explanation": "Art. 27 UNCLOS: lo Stato costiero non esercita la giurisdizione penale se il fatto interno alla nave non ha ripercussioni sulla comunità territoriale."
+ },
+ {
+  "id": "t15-009",
+  "topic": "Diritto internazionale del mare",
+  "question": "Quali poteri ha lo Stato costiero nella zona contigua?",
+  "options": [
+   "Può effettuare controlli per evitare violazioni delle proprie norme doganali, sanitarie e sull'immigrazione",
+   "Esercita piena sovranità, salvo il diritto di passaggio inoffensivo delle navi straniere",
+   "Ha il diritto esclusivo di sfruttamento delle risorse ittiche, biologiche e minerarie",
+   "Gestisce le risorse minerarie insieme all'Autorità dei fondali marini"
+  ],
+  "answer": 0,
+  "explanation": "La zona contigua (fino a 24 miglia) non attribuisce diritti di sovranità, ma consente controlli doganali, sanitari e in materia di immigrazione."
+ },
+ {
+  "id": "t15-010",
+  "topic": "Diritto internazionale del mare",
+  "question": "Che cosa prevede la zona archeologica entro il limite delle 24 miglia?",
+  "options": [
+   "Una facoltà dello Stato costiero di vendere i reperti recuperati in quella fascia",
+   "Un diritto di tutti gli Stati di effettuare liberamente scavi subacquei in quella fascia",
+   "Un obbligo dello Stato della bandiera di consegnare all'ONU i reperti trovati",
+   "Un obbligo dello Stato costiero di tutelare gli oggetti storico-archeologici presenti in quella fascia"
+  ],
+  "answer": 3,
+  "explanation": "Nella zona archeologica non si tratta di una facoltà ma di un obbligo di tutela dei beni storico-archeologici."
+ },
+ {
+  "id": "t15-011",
+  "topic": "Diritto internazionale del mare",
+  "question": "Che cosa deve fare uno Stato costiero per esercitare i propri diritti sulla zona economica esclusiva?",
+  "options": [
+   "Nulla, perché la ZEE esiste di per sé come il mare territoriale",
+   "Ottenere l'autorizzazione preventiva dell'Autorità dei fondali marini",
+   "Istituirla, depositando le coordinate presso il Segretario generale dell'ONU",
+   "Concludere un accordo con tutti gli Stati confinanti e farlo approvare dall'ITLOS"
+  ],
+  "answer": 2,
+  "explanation": "La ZEE (fino a 200 miglia) esiste solo se lo Stato la istituisce, dandone pubblicità con il deposito delle coordinate presso il Segretario generale dell'ONU."
+ },
+ {
+  "id": "t15-012",
+  "topic": "Diritto internazionale del mare",
+  "question": "La piattaforma continentale di uno Stato si estende oltre la ZEE. Quali diritti ha lo Stato costiero nella parte che va oltre le 200 miglia?",
+  "options": [
+   "Può sfruttare sia le risorse del fondale sia quelle delle acque sovrastanti",
+   "Non ha alcun diritto, perché oltre le 200 miglia vige la libertà dei mari",
+   "Può sfruttare solo le risorse del fondale, non le acque sovrastanti",
+   "Può sfruttare solo le risorse ittiche, non quelle minerarie del fondale"
+  ],
+  "answer": 2,
+  "explanation": "Oltre la ZEE lo Stato costiero sfrutta in esclusiva solo le risorse del fondale della piattaforma, non la superficie sovrastante."
+ },
+ {
+  "id": "t15-013",
+  "topic": "Diritto internazionale del mare",
+  "question": "Quale funzione svolge l'Autorità dei fondali marini?",
+  "options": [
+   "Giudicare le controversie tra Stati sull'interpretazione e sull'applicazione della UNCLOS",
+   "Registrare le navi che non hanno un legame effettivo con alcuno Stato della bandiera",
+   "Fissare il limite esterno del mare territoriale degli Stati con coste frastagliate",
+   "Conciliare lo sfruttamento delle risorse minerarie dell'alto mare con l'interesse dell'umanità alla loro preservazione"
+  ],
+  "answer": 3,
+  "explanation": "È un'organizzazione internazionale creata dalla UNCLOS per gestire le risorse dell'alto mare, che sono limitate."
+ },
+ {
+  "id": "t15-014",
+  "topic": "Diritto internazionale del mare",
+  "question": "A quale condizione il Tribunale internazionale per il diritto del mare (ITLOS) può decidere una controversia?",
+  "options": [
+   "Se tutti gli Stati coinvolti nella controversia hanno accettato la sua giurisdizione",
+   "Se lo chiede anche uno solo degli Stati parti della Convenzione di Montego Bay",
+   "Se il Consiglio di sicurezza gli ha deferito la controversia con una risoluzione",
+   "Se la controversia è promossa da un armatore privato contro uno Stato costiero"
+  ],
+  "answer": 0,
+  "explanation": "L'ITLOS, istituito dalla UNCLOS, giudica controversie tra Stati che abbiano accettato la sua giurisdizione; emette sentenze vincolanti e pareri."
+ },
+ {
+  "id": "t15-015",
+  "topic": "Diritto internazionale del mare",
+  "question": "Che cosa si intende per «bandiera ombra»?",
+  "options": [
+   "Una nave che batte la bandiera di uno Stato diverso da quello che esercita effettivamente la giurisdizione su di essa",
+   "Una nave che batte contemporaneamente la bandiera di due Stati per poter navigare in alto mare",
+   "Una nave da guerra autorizzata a inseguire le navi straniere oltre il mare territoriale",
+   "Una nave pirata che naviga senza alcuna bandiera per sottrarsi a ogni giurisdizione"
+  ],
+  "answer": 0,
+  "explanation": "Manca il legame effettivo con lo Stato della bandiera; le navi ombra sono spesso usate per traffici illeciti, ad esempio per aggirare le sanzioni contro la Russia."
+ },
+ {
+  "id": "t15-016",
+  "topic": "Diritto internazionale del mare",
+  "question": "Una nave da guerra dello Stato costiero inizia nella zona contigua l'inseguimento di una nave straniera che ha violato le leggi doganali. Quando deve cessare l'inseguimento?",
+  "options": [
+   "Quando la nave inseguita esce dalla zona contigua ed entra in alto mare",
+   "Quando la nave inseguita raggiunge il limite delle 200 miglia della ZEE",
+   "Quando la nave inseguita entra nel mare territoriale di un altro Stato",
+   "Quando lo Stato della bandiera della nave inseguita presenta una protesta"
+  ],
+  "answer": 2,
+  "explanation": "Il diritto di inseguimento deve essere motivato e continuo e può proseguire in alto mare, ma si arresta all'ingresso nel mare territoriale di un altro Stato."
+ },
+ {
+  "id": "t16-001",
+  "topic": "Diritto internazionale dell'ambiente",
+  "question": "Come era considerata, tradizionalmente, la tutela dell'ambiente nel diritto internazionale?",
+  "options": [
+   "Una materia di domestic jurisdiction, priva di norme consuetudinarie internazionali",
+   "Una materia regolata da norme consuetudinarie di ius cogens fin dal Seicento",
+   "Una materia di competenza esclusiva del Consiglio di sicurezza delle Nazioni Unite",
+   "Una materia disciplinata dalle quattro Convenzioni di Ginevra del 1958"
+  ],
+  "answer": 0,
+  "explanation": "Tradizionalmente non esistevano norme consuetudinarie che imponessero obblighi ambientali: la materia rientrava nella domestic jurisdiction."
+ },
+ {
+  "id": "t16-002",
+  "topic": "Diritto internazionale dell'ambiente",
+  "question": "Da quando si sviluppa, indicativamente, il diritto internazionale dell'ambiente e in seguito a che cosa?",
+  "options": [
+   "Dalla fine dell'Ottocento, in seguito all'estensione dei poteri degli Stati costieri",
+   "Dagli anni Sessanta del Novecento, in seguito al ripetersi di catastrofi ambientali",
+   "Dagli anni Novanta del Novecento, in seguito alla fine della Guerra fredda",
+   "Dal secondo dopoguerra, in seguito alla firma della Carta delle Nazioni Unite"
+  ],
+  "answer": 1,
+  "explanation": "Catastrofi come Santa Barbara (1969), Seveso (1976), Niagara Falls (1978), Bhopal (1984) e Černobyl' (1986) hanno fatto emergere una coscienza ambientale."
+ },
+ {
+  "id": "t16-003",
+  "topic": "Diritto internazionale dell'ambiente",
+  "question": "Quale disastro del 1976 è legato a una nube tossica di diossina fuoriuscita da un'azienda di pesticidi?",
+  "options": [
+   "Bhopal",
+   "Santa Barbara",
+   "Seveso",
+   "Niagara Falls"
+  ],
+  "answer": 2,
+  "explanation": "Nel 1976 a Seveso un'azienda di pesticidi provocò una nube tossica di diossina; Bhopal è del 1984, Santa Barbara del 1969, Niagara Falls del 1978."
+ },
+ {
+  "id": "t16-004",
+  "topic": "Diritto internazionale dell'ambiente",
+  "question": "In quale atto la CIG ha affermato che le attività umane rischiano di distruggere «lo spazio vivente» degli esseri umani, «comprese le generazioni future»?",
+  "options": [
+   "Nella sentenza Costa Rica c. Nicaragua del 2015",
+   "Nella pronuncia sulla Fonderia di Trail del 1941",
+   "Nel parere sul cambiamento climatico del 1987",
+   "Nel parere sulle armi nucleari del 1996"
+  ],
+  "answer": 3,
+  "explanation": "CIG, parere sulle armi nucleari del 1996; il riferimento alle generazioni future è centrale nel diritto dell'ambiente."
+ },
+ {
+  "id": "t16-005",
+  "topic": "Diritto internazionale dell'ambiente",
+  "question": "Che cosa affermò l'organo arbitrale nel caso della Fonderia di Trail del 1941?",
+  "options": [
+   "Che nessuno Stato può usare o permettere l'uso del proprio territorio in modo da causare danni rilevanti da fumi sul territorio di un altro Stato",
+   "Che lo Stato territoriale deve informare gli altri Stati di ogni incidente nucleare avvenuto sul proprio territorio",
+   "Che lo sviluppo deve soddisfare i bisogni della presente generazione senza compromettere quelli delle future",
+   "Che le dichiarazioni delle conferenze ONU sull'ambiente sono giuridicamente vincolanti per tutti gli Stati"
+  ],
+  "answer": 0,
+  "explanation": "Il caso della Fonderia di Trail (1941) è all'origine del divieto di inquinamento transfrontaliero."
+ },
+ {
+  "id": "t16-006",
+  "topic": "Diritto internazionale dell'ambiente",
+  "question": "Secondo la CIG (sentenza del 2015, Costa Rica c. Nicaragua e Nicaragua c. Costa Rica), quale obbligo deriva dal divieto di inquinamento transfrontaliero?",
+  "options": [
+   "Un obbligo pattizio di risarcire il danno soltanto dopo che si è verificato",
+   "Un obbligo di soft law di ridurre le emissioni secondo l'Accordo di Parigi",
+   "Un obbligo di sottoporre ogni progetto industriale all'approvazione dell'ONU",
+   "Un obbligo consuetudinario di prevenzione, che impone una valutazione dell'impatto ambientale"
+  ],
+  "answer": 3,
+  "explanation": "La CIG ritiene che il divieto corrisponda a una norma consuetudinaria che impone di prevenire il danno, valutando prima l'impatto ambientale delle attività."
+ },
+ {
+  "id": "t16-007",
+  "topic": "Diritto internazionale dell'ambiente",
+  "question": "Nel 1986 le autorità sovietiche non avvisarono gli altri Stati dell'incidente di Černobyl'. Quale obbligo, oggi affermato dalla giurisprudenza internazionale, non rispettarono?",
+  "options": [
+   "L'obbligo di condurre una valutazione dell'impatto ambientale prima di ogni attività",
+   "L'obbligo dello Stato territoriale di informare gli altri Stati di un incidente dannoso per l'ambiente",
+   "L'obbligo di depositare le coordinate dell'impianto presso il Segretario generale dell'ONU",
+   "L'obbligo di sottoporre la controversia alla giurisdizione obbligatoria della CIG"
+  ],
+  "answer": 1,
+  "explanation": "Accanto all'obbligo di informazione si afferma l'obbligo di tutti gli Stati di collaborare a misure preventive o di reazione al danno ambientale."
+ },
+ {
+  "id": "t16-008",
+  "topic": "Diritto internazionale dell'ambiente",
+  "question": "Con quali atti si concludono di regola le Conferenze mondiali sull'ambiente organizzate dall'ONU?",
+  "options": [
+   "Con trattati internazionali immediatamente vincolanti per tutti i partecipanti",
+   "Con risoluzioni vincolanti del Consiglio di sicurezza in materia ambientale",
+   "Con dichiarazioni di princìpi, atti di soft law di per sé non vincolanti",
+   "Con sentenze arbitrali sulle controversie ambientali tra gli Stati partecipanti"
+  ],
+  "answer": 2,
+  "explanation": "Le dichiarazioni (Stoccolma 1972, Rio 1992, Johannesburg 2002, Rio 2012) sono soft law, ma codificano consuetudini e contribuiscono a nuovi principi."
+ },
+ {
+  "id": "t16-009",
+  "topic": "Diritto internazionale dell'ambiente",
+  "question": "Perché le dichiarazioni di princìpi delle conferenze ONU sull'ambiente sono rilevanti pur non essendo vincolanti?",
+  "options": [
+   "Perché codificano principi consuetudinari e contribuiscono alla creazione di nuovi principi, poi ripresi nei trattati",
+   "Perché diventano vincolanti automaticamente dopo dieci anni dalla loro adozione",
+   "Perché sono applicate dall'ITLOS come fonte primaria nelle controversie ambientali",
+   "Perché prevalgono sui trattati internazionali in caso di conflitto tra norme"
+  ],
+  "answer": 0,
+  "explanation": "Un principio affermato in modo non vincolante può essere poi formalizzato in un trattato, come è avvenuto con l'Accordo di Parigi del 2015."
+ },
+ {
+  "id": "t16-010",
+  "topic": "Diritto internazionale dell'ambiente",
+  "question": "Da quale documento è tratta la definizione di sviluppo sostenibile come sviluppo che soddisfa i bisogni della presente generazione senza compromettere quelli delle generazioni future?",
+  "options": [
+   "Dal Rapporto IPCC The Physical Science Basis del 2021",
+   "Dall'Accordo di Parigi del 2015",
+   "Dal Rapporto Our Common Future del 1987",
+   "Dal parere della CIG sulle armi nucleari del 1996"
+  ],
+  "answer": 2,
+  "explanation": "Il principio, introdotto nelle Dichiarazioni di Stoccolma e di Rio, usa la definizione del Rapporto Our Common Future (1987)."
+ },
+ {
+  "id": "t16-011",
+  "topic": "Diritto internazionale dell'ambiente",
+  "question": "Che cosa afferma il Rapporto IPCC del 9 agosto 2021 sul riscaldamento globale?",
+  "options": [
+   "Che il legame tra attività umane ed eventi climatici estremi resta incerto e da approfondire",
+   "Che il riscaldamento globale dipende soprattutto da cause naturali non controllabili",
+   "Che gli obiettivi dell'Accordo di Parigi sono stati ormai pienamente raggiunti",
+   "Che è inequivocabile che l'influenza umana ha riscaldato l'atmosfera, l'oceano e la Terra"
+  ],
+  "answer": 3,
+  "explanation": "A differenza dei Rapporti precedenti, la responsabilità dell'uomo è considerata chiara e indubbia: ciò significa che si può porvi rimedio."
+ },
+ {
+  "id": "t16-012",
+  "topic": "Diritto internazionale dell'ambiente",
+  "question": "In che cosa consiste la diversità di vedute tra «nord» e «sud» del mondo in materia ambientale?",
+  "options": [
+   "I Paesi già industrializzati rivendicano il diritto allo sviluppo contro i vincoli ambientali chiesti dai Paesi in via di sviluppo",
+   "I Paesi a recente industrializzazione rivendicano il diritto allo sviluppo contro i vincoli ambientali chiesti dai Paesi già industrializzati",
+   "I Paesi del sud chiedono di affidare la tutela dell'ambiente alla domestic jurisdiction dei soli Stati del nord",
+   "I Paesi del nord negano che il diritto a un ambiente salubre abbia un collegamento con i diritti umani"
+  ],
+  "answer": 1,
+  "explanation": "La tutela dell'ambiente può entrare in conflitto con il diritto allo sviluppo economico rivendicato dai Paesi a recente industrializzazione."
  }
 ]
