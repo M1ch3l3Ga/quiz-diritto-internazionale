@@ -6,7 +6,7 @@ Applicazione web per esercitarsi con test a risposta multipla: 20 domande a sess
 - **Tecnologia:** C# / Blazor WebAssembly (.NET 10), pubblicata gratis su **GitHub Pages**.
 - **Utenti e statistiche:** **Supabase** (piano gratuito): accesso con email e password,
   sessioni e risposte salvate nel database e visibili da qualsiasi dispositivo.
-- **Domande:** `QuizApp/wwwroot/data/questions.json` (301 domande sugli appunti corretti di
+- **Domande:** `QuizApp/wwwroot/data/questions.json` (686 domande sugli appunti corretti di
   Diritto internazionale, fino alla lezione del 30/11/2026 sul diritto internazionale del mare
   e dell'ambiente).
 

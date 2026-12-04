@@ -76,7 +76,7 @@ else
             _sessions = await Stats.GetSessionsAsync();
             var answers = await Stats.GetAnswersAsync();
             _topicStats = QuizService.TopicStats(answers, await Quiz.GetTopicsAsync());
-            _pendingErrors = QuizService.PendingErrors(answers);
+            _pendingErrors = QuizService.PendingErrors(answers, await Quiz.GetQuestionsAsync());
         }
         catch (Exception ex) when (ex is AuthException or InvalidOperationException or HttpRequestException)
         {

@@ -30,14 +30,20 @@
             <h2>Nuova sessione</h2>
             <p class="muted">
                 @Quiz.Count domande a sessione, con 4 risposte ciascuna: dopo ogni risposta vedi subito la correzione e la spiegazione.
-                @if (_pendingErrors > 0)
+                @if (_seen < _total)
+                {
+                    <span> Hanno la precedenza le domande che non hai ancora visto (@(_total - _seen)); per ripassare quelle sbagliate scegli «Risposte errate da ripassare».</span>
+                }
+                else if (_pendingErrors > 0)
                 {
                     <span> Una parte delle domande ripropone quelle sbagliate in passato.</span>
                 }
+                <span> Una domanda sbagliata resta da ripassare finché non la indovini @QuizService.MasteryStreak volte di fila.</span>
             </p>
             <label>Argomento
                 <select @bind="_topic">
                     <option value="">Tutti gli argomenti</option>
+                    <option value="@QuizService.ReviewTopic" disabled="@(_pendingErrors == 0)">Risposte errate da ripassare (@_pendingErrors)</option>
                     @foreach (var t in _topics)
                     {
                         <option value="@t">@t</option>
@@ -74,7 +80,7 @@
             _topics = await Quiz.GetTopicsAsync();
             _sessions = await Stats.GetSessionsAsync();
             _answers = await Stats.GetAnswersAsync();
-            _pendingErrors = QuizService.PendingErrors(_answers);
+            _pendingErrors = QuizService.PendingErrors(_answers, questions);
             var ids = questions.Select(q => q.Id).ToHashSet();
             _seen = _answers.Select(a => a.QuestionId).Where(ids.Contains).Distinct().Count();
         }
