@@ -1,4 +1,5 @@
 using System.Net.Http.Json;
+using Microsoft.AspNetCore.Components.WebAssembly.Http;
 using QuizApp.Models;
 
 namespace QuizApp.Services;
@@ -22,7 +23,14 @@ public sealed class QuizService(HttpClient http, AppConfig config)
 
     public async Task<IReadOnlyList<Question>> GetQuestionsAsync()
     {
-        _questions ??= await http.GetFromJsonAsync<List<Question>>("data/questions.json") ?? new();
+        if (_questions is not null) return _questions;
+        // NoCache: il browser chiede sempre al server se il file è cambiato (risposta 304 se è uguale),
+        // così le domande aggiornate compaiono subito invece che dopo i 10 minuti di cache di GitHub Pages.
+        using var request = new HttpRequestMessage(HttpMethod.Get, "data/questions.json");
+        request.SetBrowserRequestCache(BrowserRequestCache.NoCache);
+        using var response = await http.SendAsync(request);
+        response.EnsureSuccessStatusCode();
+        _questions = await response.Content.ReadFromJsonAsync<List<Question>>() ?? new();
         return _questions;
     }
 
